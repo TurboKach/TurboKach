@@ -2,8 +2,8 @@
      Source + how it works: https://github.com/TurboKach/ai-token-burn -->
 <a href="https://turbokach.github.io/ai-token-burn/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TurboKach/ai-token-burn/master/assets/overview-dark.svg">
-    <img alt="Token burn — Claude Code + Codex" src="https://raw.githubusercontent.com/TurboKach/ai-token-burn/master/assets/overview-light.svg" width="720">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TurboKach/ai-token-burn/output/assets/overview-dark.svg">
+    <img alt="Token burn — Claude Code + Codex" src="https://raw.githubusercontent.com/TurboKach/ai-token-burn/output/assets/overview-light.svg" width="720">
   </picture>
 </a>
 
